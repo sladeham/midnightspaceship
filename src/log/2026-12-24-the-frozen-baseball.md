@@ -7,7 +7,7 @@ I’ve never made a play in baseball that changed anything. I was athletic and f
 
 My time on the field might have come to an end that year, but my relationship with baseball did not. I still watched the Houston Astros nightly, collected baseball cards, and absorbed movies about the sport like The Natural and Field of Dreams.
 
-My dad gave me some books about the game for Christmas that year. They weren’t instructional or educational, but behind-the-scenes stuff by guys like Bob Ueucker and Ron Luciano. I think my dad was trying to keep me connected to the game after my high school revolt.
+My dad gave me some books about the game for Christmas that year. They weren’t instructional or educational, but behind-the-scenes stuff by guys like Bob Uecker and Ron Luciano. I think my dad was trying to keep me connected to the game after my high school revolt.
 
 The books were stuffed with old stories about the more dubious and unscrupulous parts of the game, including little ways that baseball organizations conspired off the field to influence the score.
 
