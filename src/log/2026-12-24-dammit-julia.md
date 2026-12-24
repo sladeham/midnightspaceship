@@ -3,7 +3,7 @@ title: "Dammit, Julia"
 date: 2026-12-24T12:50:00-06:00
 ---
 
-I’m sitting in a coffee shop. I just watched an old man count out $2500 Canadian (which is still like $700 American). Then he pulled a cell phone out of a leather pouch, made a call, and asked to borrow $100. Julia, the girl on the other end, wasn’t having it.
+I’m sitting in a coffee shop. I just watched an old man count out $2,500 Canadian (which is still like $70 USD). Then he pulled a cell phone out of a leather pouch, made a call, and asked to borrow $100. Julia, the girl on the other end, wasn’t having it.
 
 “Dammit, Julia. I have five dollars to my name.”
 
