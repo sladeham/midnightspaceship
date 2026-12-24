@@ -17,7 +17,11 @@ bodyClass: is-post
   <div class="prose">
     {{ content | safe }}
   </div>
-  <p class="endmark" aria-hidden="true">◆</p>
+  <aside class="signup">
+    <p class="signup__t">Want more? Join the mailing list.</p>
+    <a class="signup__btn" href="{{ site.mailingList }}">Sign up</a>
+  </aside>
+  <div class="hullmark" aria-hidden="true">{{ page.date | stardate }}</div>
 </article>
 <nav class="course" aria-label="More log entries">
   {% if prev %}<a class="course__prev" href="{{ prev.url }}"><span class="readout">← {{ prev.date | stardate }}</span><span class="course__t">{{ prev.data.title }}</span></a>{% else %}<span></span>{% endif %}

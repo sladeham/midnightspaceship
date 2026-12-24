@@ -150,3 +150,19 @@
   pager.hidden = false;
   render(false);
 })();
+
+// reading gauge on entries
+(() => {
+  const bar = document.querySelector(".progress i");
+  if (!bar) return;
+  let ticking = false;
+  const update = () => {
+    const max = document.documentElement.scrollHeight - innerHeight;
+    const f = max > 0 ? Math.min(1, Math.max(0, scrollY / max)) : 1;
+    bar.style.transform = `scaleX(${f})`;
+    ticking = false;
+  };
+  addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  addEventListener("resize", update);
+  update();
+})();

@@ -89,6 +89,9 @@
       <a href="{{ site.mainSite }}" rel="me">SladeHam.com <span aria-hidden="true">↗</span></a>
     </nav>
   </div>
+  {%- if bodyClass == "is-post" %}
+  <div class="progress" aria-hidden="true"><i></i></div>
+  {%- endif %}
 </header>
 <main id="main">
 {{ content | safe }}
