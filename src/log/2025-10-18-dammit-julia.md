@@ -1,6 +1,6 @@
 ---
 title: "Dammit, Julia"
-date: 2026-12-24T12:50:00-06:00
+date: 2025-10-18T15:20:00-04:00
 ---
 
 I’m sitting on the patio of a coffee shop in Ottawa, Ontario, where I just watched an old man count out $2,500 Canadian (which is like $70 USD) from the worn leather fanny pack latched around his waist. He counted it twice before tucking it back in, then fished a cell phone from the same pouch and made a call. He asked to borrow $100 from the person on the other end - a female based on the pitch of tinny vocals, and one who was having none of this guy’s shit.

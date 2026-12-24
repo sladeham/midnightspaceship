@@ -1,6 +1,6 @@
 ---
 title: "The Frozen Baseball"
-date: 2026-12-24T12:45:00-06:00
+date: 2026-04-24T13:06:00-05:00
 ---
 
 I’ve never made a play in baseball that changed anything. I was athletic and fast, but also tall enough to trip over myself. My younger brother was built like a truck. He was a home run hitter in Little League, so on game days, after my team inevitably lost, I’d go over to his field and wait behind the fence so I could return one of his homers for a snowcone. I frequently left the ballfield on a sugar high, but I never went home feeling like I’d made much difference. By my senior year of high school I’d clashed with my coach and quit the team, marking the last time I’d play nine innings of anything other than softball.
