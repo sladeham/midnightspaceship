@@ -5,6 +5,7 @@ bodyClass: is-home
 {%- set entries = collections.log | reverse -%}
 {%- set first = collections.log | first -%}
 {%- set latest = entries | first -%}
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false"><filter id="frost-edge" x="-2%" y="-2%" width="104%" height="104%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="edge"/><feFlood flood-color="#eef4ff" flood-opacity=".5"/><feComposite in2="edge" operator="in" result="rim"/><feFlood flood-color="#eef4ff" flood-opacity=".07"/><feComposite in2="SourceAlpha" operator="in" result="haze"/><feMerge><feMergeNode in="haze"/><feMergeNode in="rim"/></feMerge></filter></svg>
 <section class="viewport" aria-label="{{ site.title }}">
   <canvas class="viewport__stars" aria-hidden="true"></canvas>
   <div class="viewport__glass" aria-hidden="true"></div>
