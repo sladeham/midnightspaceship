@@ -22,31 +22,5 @@ bodyClass: is-home
   <div class="gauge"><span class="gauge__k">Ship time</span><span class="gauge__v" data-clock>--:--:--</span></div>
 </section>
 
-<section class="log" aria-labelledby="log-h">
-  <h2 id="log-h" class="log__h readout">Ship's log</h2>
-  <ol class="log__list" reversed>
-  {%- for post in entries %}
-    <li class="log__item log__item--{{ ['void','deep'][loop.index0 % 2] }}">
-      <a href="{{ post.url }}">
-        <span class="log__meta readout"><b>{{ post.date | stardate }}</b><time datetime="{{ post.date | isoDate }}">{{ post.date | shipDate }}</time></span>
-        <span class="log__body">
-          <span class="log__t">{{ post.data.title }}</span>
-          <span class="log__x">{{ post.content | excerpt(32) }}</span>
-        </span>
-      </a>
-    </li>
-  {%- endfor %}
-  </ol>
-  <nav class="pager" aria-label="Log pages" hidden>
-    <div class="pager__per readout"><span>Show</span>
-      <button type="button" data-per="10">10</button>
-      <button type="button" data-per="25">25</button>
-      <button type="button" data-per="50">50</button>
-    </div>
-    <div class="pager__nav readout">
-      <button type="button" data-go="-1">← Newer</button>
-      <span class="pager__pos" aria-live="polite"></span>
-      <button type="button" data-go="1">Older →</button>
-    </div>
-  </nav>
-</section>
+{%- set logEntries = entries -%}
+{% include "log-list.njk" %}

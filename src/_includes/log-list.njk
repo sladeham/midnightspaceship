@@ -1,0 +1,28 @@
+<section class="log" aria-labelledby="log-h">
+  <h2 id="log-h" class="log__h readout">{{ logHeading or "Ship's log" }}</h2>
+  <ol class="log__list" reversed>
+  {%- for post in logEntries %}
+    <li class="log__item log__item--{{ ['void','deep'][loop.index0 % 2] }}">
+      <a href="{{ post.url }}">
+        <span class="log__meta readout"><b>{{ post.date | stardate }}</b><time datetime="{{ post.date | isoDate }}">{{ post.date | shipDate }}</time></span>
+        <div class="log__body">
+          <h3 class="log__t">{{ post.data.title }}</h3>
+          <span class="log__x">{{ post.content | excerpt(32) }}</span>
+        </div>
+      </a>
+    </li>
+  {%- endfor %}
+  </ol>
+  <nav class="pager" aria-label="Log pages" hidden>
+    <div class="pager__per readout"><span>Show</span>
+      <button type="button" data-per="10">10</button>
+      <button type="button" data-per="25">25</button>
+      <button type="button" data-per="50">50</button>
+    </div>
+    <div class="pager__nav readout">
+      <button type="button" data-go="-1">← Newer</button>
+      <span class="pager__pos" aria-live="polite"></span>
+      <button type="button" data-go="1">Older →</button>
+    </div>
+  </nav>
+</section>

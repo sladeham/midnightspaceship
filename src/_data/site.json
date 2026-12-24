@@ -1,9 +1,19 @@
 {
   "title": "Midnight Spaceship",
   "tagline": "floating in a most peculiar way",
-  "description": "Midnight Spaceship is a blog exploring creativity and process by stand-up comedian, author, and filmmaker, Slade Ham.",
+  "description": "Comedian and writer Slade Ham's blog: notes on the zeitgeist, practical philosophy and musings from a lone ship drifting through the modern world.",
   "url": "https://midnightspaceship.com",
   "author": "Slade Ham",
   "mailingList": "https://eepurl.com/cVECrL",
-  "mainSite": "https://www.sladeham.com"
+  "mainSite": "https://www.sladeham.com",
+  "homeTitle": "Midnight Spaceship · The blog of comedian Slade Ham",
+  "authorJob": "Stand-up comedian and writer",
+  "authorUrl": "https://www.sladeham.com",
+  "sameAs": [
+    "https://www.sladeham.com",
+    "https://www.youtube.com/sladeham",
+    "https://www.facebook.com/sladehamcomedy",
+    "https://www.instagram.com/sladeham"
+  ],
+  "ogImage": "/assets/images/og-card.jpg"
 }

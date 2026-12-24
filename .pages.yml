@@ -24,6 +24,15 @@ content:
           time: true
           timezone: America/Chicago
           format: "yyyy-MM-dd'T'HH:mm:ssXXX"
+      - name: topics
+        label: Topics
+        type: select
+        options:
+          multiple: true
+          values: [Zeitgeist, Philosophy, Musings]
+      - name: description
+        label: Search summary (optional, about 155 characters; if blank, the opening lines are used)
+        type: text
       - name: body
         label: Entry
         type: rich-text

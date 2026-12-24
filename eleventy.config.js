@@ -40,6 +40,12 @@ export default function (eleventyConfig) {
     const { y, m, d: dd } = parts(d);
     return `${dd}.${m}.${y}`;
   });
+  // JSON for <script type="application/ld+json">, safe inside HTML
+  eleventyConfig.addFilter("jsonld", (obj) => JSON.stringify(obj).replace(/</g, "\\u003c"));
+  eleventyConfig.addFilter("blogPostRefs", (posts, base) => (posts || []).map((p) => ({ "@type": "BlogPosting", headline: p.data.title, url: base + p.url, datePublished: new Date(p.date).toISOString() })));
+  eleventyConfig.addFilter("wordCount", (html) => String(html || "").replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length);
+  eleventyConfig.addFilter("withTopic", (posts, name) => (posts || []).filter((p) => (p.data.topics || []).includes(name)));
+  eleventyConfig.addFilter("topicSlug", (name, topics) => ((topics || []).find((t) => t.name === name) || {}).slug);
   eleventyConfig.addFilter("isoDate", (d) => new Date(d).toISOString());
   eleventyConfig.addFilter("year", (d) => parts(d).y);
   eleventyConfig.addFilter("month", (d) => parts(d).m);

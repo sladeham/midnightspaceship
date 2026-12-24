@@ -10,8 +10,12 @@ bodyClass: is-post
       <span>Stardate <b>{{ page.date | stardate }}</b></span>
       <span><time datetime="{{ page.date | isoDate }}">{{ page.date | shipDate }}</time></span>
       <span>{{ content | readMins }} min read</span>
+      {%- if topics and topics.length %}
+      <span class="topics">{% for t in topics %}<a href="/topics/{{ t | topicSlug(topicsList) }}/">{{ t }}</a>{% endfor %}</span>
+      {%- endif %}
     </p>
     <h1 class="entry__title">{{ title }}</h1>
+    <p class="byline readout">By <a href="/about/" rel="author">{{ site.author }}</a></p>
   </header>
   <div class="prose">
     {{ content | safe }}
