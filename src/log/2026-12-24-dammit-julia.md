@@ -7,7 +7,7 @@ I’m sitting on the patio of a coffee shop in Ottawa, Ontario, where I just wat
 
 “Dammit, Julia. I have five dollars to my name.”
 
-Now, I don’t know why he needs more money or who Julia is or why he’s lying to her, but he hung up with an aggressive press of the finger and he’s now lining up the tables and chairs to match the lines on the floor. We have to control what we can, I guess.
+Now, I don’t know why he needs more money or who Julia is or why he’s lying to her, but he hung up with an aggressive press of the finger and he’s now lining up the tables and chairs to match the lines on the floor down to the millimeter. We control what we can, I guess.
 
 Also, a bunch of wrinkled up paper wads and sugar packets just fell out of his pouch.
 
