@@ -1,0 +1,13 @@
+---
+layout: layouts/base.njk
+bodyClass: is-page
+---
+<article class="entry">
+  <header class="entry__head">
+    <p class="readout"><span>{{ title }}</span></p>
+  </header>
+  {% if photo %}<figure class="portrait"><img src="{{ photo }}" alt="{{ site.author }}" loading="lazy"></figure>{% endif %}
+  <div class="prose">
+    {{ content | safe }}
+  </div>
+</article>

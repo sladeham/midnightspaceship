@@ -1,0 +1,24 @@
+---
+layout: layouts/base.njk
+bodyClass: is-post
+---
+{%- set prev = collections.log | getPreviousCollectionItem(page) -%}
+{%- set next = collections.log | getNextCollectionItem(page) -%}
+<article class="entry">
+  <header class="entry__head">
+    <p class="readout">
+      <span>Stardate <b>{{ page.date | stardate }}</b></span>
+      <span><time datetime="{{ page.date | isoDate }}">{{ page.date | shipDate }}</time></span>
+      <span>{{ content | readMins }} min read</span>
+    </p>
+    <h1 class="entry__title">{{ title }}</h1>
+  </header>
+  <div class="prose">
+    {{ content | safe }}
+  </div>
+  <p class="endmark" aria-hidden="true">◆</p>
+</article>
+<nav class="course" aria-label="More log entries">
+  {% if prev %}<a class="course__prev" href="{{ prev.url }}"><span class="readout">← {{ prev.date | stardate }}</span><span class="course__t">{{ prev.data.title }}</span></a>{% else %}<span></span>{% endif %}
+  {% if next %}<a class="course__next" href="{{ next.url }}"><span class="readout">{{ next.date | stardate }} →</span><span class="course__t">{{ next.data.title }}</span></a>{% endif %}
+</nav>

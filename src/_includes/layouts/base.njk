@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if title and page.url != "/" %}{{ title }} · {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ (description or (content | excerpt(30)) or site.description) | striptags | truncate(160) }}">
+<meta name="theme-color" content="#06080c">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:title" content="{{ title or site.title }}">
+<meta property="og:type" content="{{ 'article' if layout == 'layouts/post.njk' else 'website' }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="/feed.xml">
+<link rel="preload" href="/assets/fonts/big-shoulders-display-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/jetbrains-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2306080c'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23ffb04a'/%3E%3C/svg%3E">
+</head>
+<body class="{{ bodyClass or '' }}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bridge">
+  <div class="bridge__in">
+    <a class="mark" href="/"><span class="pip" aria-hidden="true"></span>Midnight Spaceship</a>
+    <nav class="nav" aria-label="Main">
+      <a href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>Log</a>
+      <a href="/about/"{% if page.url == "/about/" %} aria-current="page"{% endif %}>About</a>
+      <a href="{{ site.mainSite }}" rel="me">SladeHam.com <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+{{ content | safe }}
+</main>
+<footer class="hull">
+  <div class="hull__in">
+    <span>© {{ build.year }} {{ site.author }}</span>
+    <span class="hull__links">
+      <a href="/feed.xml">RSS</a>
+      <a href="{{ site.mailingList }}">Mailing list</a>
+      <a href="{{ site.mainSite }}">SladeHam.com</a>
+    </span>
+  </div>
+</footer>
+<script src="/assets/js/ship.js" defer></script>
+</body>
+</html>

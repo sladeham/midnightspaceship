@@ -1,0 +1,44 @@
+media:
+  input: src/assets/images
+  output: /assets/images
+
+content:
+  - name: log
+    label: Log entries
+    type: collection
+    path: src/log
+    filename: '{year}-{month}-{day}-{primary}.md'
+    view:
+      fields: [title, date]
+      default: { sort: date, order: desc }
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Date
+        type: date
+        required: true
+        options:
+          time: true
+          timezone: America/Chicago
+          format: "yyyy-MM-dd'T'HH:mm:ssXXX"
+      - name: body
+        label: Entry
+        type: rich-text
+
+  - name: about
+    label: About page
+    type: file
+    path: src/about.md
+    fields:
+      - name: title
+        label: Page title
+        type: string
+      - name: photo
+        label: Photo
+        type: image
+      - name: body
+        label: About text
+        type: rich-text
