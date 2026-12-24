@@ -17,7 +17,7 @@ bodyClass: is-home
 
 <section class="console" aria-label="Instruments">
   <div class="gauge"><span class="gauge__k">Log entries</span><span class="gauge__v">{{ collections.log.length | pad3 }}</span></div>
-  <div class="gauge"><span class="gauge__k">Last transmission</span><span class="gauge__v">{{ latest.date | dotDate }}</span></div>
+  <div class="gauge"><span class="gauge__k">Last transmission</span><span class="gauge__v">{{ latest.date | shipDate }}</span></div>
   <div class="gauge"><span class="gauge__k">Stardate</span><span class="gauge__v" data-stardate>{{ build.now | stardate }}</span></div>
   <div class="gauge"><span class="gauge__k">Ship time</span><span class="gauge__v" data-clock>--:--:--</span></div>
 </section>
