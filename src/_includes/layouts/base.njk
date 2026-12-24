@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
 {%- set isPost = (layout == "layouts/post.njk") -%}
 {%- set pageTitle = site.homeTitle if page.url == "/" else ((title ~ " · Midnight Spaceship · Slade Ham") if title else site.title) -%}
 {%- set pageDesc = (description or (site.description if page.url == "/" else autoDescription) or site.description) | striptags -%}
