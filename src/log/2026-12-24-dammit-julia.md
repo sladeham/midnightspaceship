@@ -3,10 +3,12 @@ title: "Dammit, Julia"
 date: 2026-12-24T12:50:00-06:00
 ---
 
-I’m sitting in a coffee shop. I just watched an old man count out $2,500 Canadian (which is still like $70 USD). Then he pulled a cell phone out of a leather pouch, made a call, and asked to borrow $100. Julia, the girl on the other end, wasn’t having it.
+I’m sitting on the patio of a coffee shop in Ottawa, Ontario, where I just watched an old man count out $2,500 Canadian (which is like $70 USD) from the worn leather fanny pack latched around his waist. He counted it twice before tucking it back in, then fished a cell phone from the same pouch and made a call. He asked to borrow $100 from the person on the other end - a female based on the pitch of tinny vocals, and one who was having none of this guy’s shit.
 
 “Dammit, Julia. I have five dollars to my name.”
 
-I don’t know who Julia is or why he needs more money or why he’s lying to her, but he is now no longer making pledge calls and is instead lining up the tables and chairs to match the lines on the floor. Also, a bunch of wrinkled up paper wads and sugar packets just fell out of his pouch.
+Now, I don’t know why he needs more money or who Julia is or why he’s lying to her, but he hung up with an aggressive press of the finger and he’s now lining up the tables and chairs to match the lines on the floor. We have to control what we can, I guess.
 
-PS - Before you feel too bad, the dude does still have $2,500.
+Also, a bunch of wrinkled up paper wads and sugar packets just fell out of his pouch.
+
+Before I feel too bad, I tell myself, the dude does still have $2,500.
