@@ -11,7 +11,7 @@ She’s the one that my brother caught standing at the refrigerator with the doo
 
 “If I see you standing there one more time…” he said.
 
-Twenty minutes later we walked back into the kitchen to find she had pulled up a chair and was staring at the open-again refrigerator, seated like Rodin’s Thinker
+Twenty minutes later we walked back into the kitchen to find she had pulled up a chair and was staring at the open-again refrigerator, seated like Rodin’s Thinker.
 
 “What?! I’m not standing!”
 
@@ -21,7 +21,7 @@ This week, during a prim and proper conversation about tea and crumpets, she and
 
 I thought I was doing okay but she kept scrunching her face up when I talked.
 
-“Is my English accent that bad?” I asked. She just shook her head and laughed, either unable to describe by inadequacy or maybe unwilling to potentially hurt my feelings.
+“Is my English accent that bad?” I asked. She just shook her head and laughed, either unable to describe my inadequacy or maybe unwilling to potentially hurt my feelings.
 
 “Fine,” I said. “On a scale from A to Z, where A means I did a really good job, all the way to Z which is the worst, where do I land?”
 
