@@ -27,8 +27,7 @@
   }
 
   // Starfield in the viewport
-  const canvas = document.querySelector(".viewport__stars");
-  if (!canvas) return;
+  document.querySelectorAll(".viewport__stars, .porthole__stars").forEach((canvas) => {
   const ctx = canvas.getContext("2d");
   let w = 0, h = 0, dpr = 1, stars = [];
 
@@ -95,6 +94,7 @@
       if (running) { last = performance.now(); requestAnimationFrame(loop); }
     }).observe(canvas);
   }
+  });
 })();
 
 

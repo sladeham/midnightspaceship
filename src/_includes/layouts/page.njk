@@ -6,7 +6,8 @@ bodyClass: is-page
   <header class="entry__head">
     <p class="readout"><span>{{ title }}</span></p>
   </header>
-  {% if photo %}<figure class="portrait"><img src="{{ photo }}" alt="{{ site.author }}" loading="lazy"></figure>{% endif %}
+  {% if porthole %}<div class="porthole" aria-hidden="true"><canvas class="porthole__stars"></canvas><div class="porthole__glass"></div></div>
+  {% elif photo %}<figure class="portrait"><img src="{{ photo }}" alt="{{ site.author }}" loading="lazy"></figure>{% endif %}
   <div class="prose">
     {{ content | safe }}
   </div>
