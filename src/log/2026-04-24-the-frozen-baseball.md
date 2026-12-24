@@ -47,4 +47,4 @@ The Astros finished 42 games out of first that season.
 
 ---
 
-\*Previously appeared in *Comedians Talking Baseball* by Mike Vance.
+\*Previously appeared in [*Comedians Talking Baseball*](https://www.amazon.com/dp/1965272185) by Mike Vance.
