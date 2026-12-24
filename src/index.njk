@@ -37,4 +37,16 @@ bodyClass: is-home
     </li>
   {%- endfor %}
   </ol>
+  <nav class="pager" aria-label="Log pages" hidden>
+    <div class="pager__per readout"><span>Show</span>
+      <button type="button" data-per="10">10</button>
+      <button type="button" data-per="25">25</button>
+      <button type="button" data-per="50">50</button>
+    </div>
+    <div class="pager__nav readout">
+      <button type="button" data-go="-1">← Newer</button>
+      <span class="pager__pos" aria-live="polite"></span>
+      <button type="button" data-go="1">Older →</button>
+    </div>
+  </nav>
 </section>

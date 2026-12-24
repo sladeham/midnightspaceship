@@ -98,6 +98,17 @@ img{max-width:100%;height:auto}
 .log__t{font-size:1.85rem;line-height:1.15;font-weight:400;color:var(--t);transition:color .2s}
 .log__x{color:var(--x);font-size:1.06rem;line-height:1.6}
 
+/* log paging */
+.pager{max-width:50rem;margin:0 auto;padding:2rem 1.5rem 0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem 2rem}
+.pager[hidden]{display:none}
+.pager__per,.pager__nav{display:flex;align-items:center;gap:.5rem}
+.pager button{font:inherit;letter-spacing:inherit;text-transform:inherit;color:var(--dim);background:none;border:1px solid var(--line);padding:.55rem .8rem;min-height:44px;cursor:pointer;transition:color .2s,border-color .2s}
+.pager button:hover:not(:disabled){color:var(--text);border-color:var(--amber)}
+.pager button[aria-pressed=true]{color:var(--amber);border-color:var(--amber)}
+.pager button:disabled{opacity:.35;cursor:default}
+.pager__pos{padding:0 .5rem;color:var(--faint)}
+.log{margin-bottom:4rem}
+
 /* entry / post */
 .entry{max-width:var(--measure);margin:4.5rem auto 0;padding:0 1.5rem}
 .entry__head{margin-bottom:2.5rem}

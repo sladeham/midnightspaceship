@@ -97,3 +97,56 @@
   }
 })();
 
+
+// Ship's log paging: 10 entries a page by default, 25 or 50 on request.
+// The choice and page ride in the address (?per=25&page=2) so a link keeps them.
+(() => {
+  const list = document.querySelector(".log__list");
+  const pager = document.querySelector(".pager");
+  if (!list || !pager) return;
+  const items = Array.from(list.children);
+  const SIZES = [10, 25, 50];
+  if (items.length <= SIZES[0]) return;           // nothing to page yet
+
+  const q = new URLSearchParams(location.search);
+  let per = SIZES.includes(+q.get("per")) ? +q.get("per") : SIZES[0];
+  let page = Math.max(1, parseInt(q.get("page"), 10) || 1);
+
+  const perBtns = pager.querySelectorAll("[data-per]");
+  const prev = pager.querySelector('[data-go="-1"]');
+  const next = pager.querySelector('[data-go="1"]');
+  const pos = pager.querySelector(".pager__pos");
+
+  const render = (scroll) => {
+    const pages = Math.max(1, Math.ceil(items.length / per));
+    page = Math.min(page, pages);
+    const start = (page - 1) * per, end = start + per;
+    let shown = 0;
+    items.forEach((li, i) => {
+      const on = i >= start && i < end;
+      li.hidden = !on;
+      if (on) {                                     // keep the bands alternating on every page
+        li.classList.toggle("log__item--void", shown % 2 === 0);
+        li.classList.toggle("log__item--deep", shown % 2 === 1);
+        shown++;
+      }
+    });
+    perBtns.forEach((b) => b.setAttribute("aria-pressed", String(+b.dataset.per === per)));
+    perBtns.forEach((b) => { b.hidden = +b.dataset.per > SIZES[0] && items.length <= SIZES[SIZES.indexOf(+b.dataset.per) - 1]; });
+    prev.disabled = page <= 1;
+    next.disabled = page >= pages;
+    pos.textContent = `Page ${page} of ${pages}`;
+    pager.querySelector(".pager__nav").hidden = pages < 2;
+    const p = new URLSearchParams(location.search);
+    per === SIZES[0] ? p.delete("per") : p.set("per", per);
+    page === 1 ? p.delete("page") : p.set("page", page);
+    history.replaceState(null, "", location.pathname + (p.toString() ? "?" + p : "") + location.hash);
+    if (scroll) document.getElementById("log-h").scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+
+  perBtns.forEach((b) => b.addEventListener("click", () => { per = +b.dataset.per; page = 1; render(true); }));
+  prev.addEventListener("click", () => { page--; render(true); });
+  next.addEventListener("click", () => { page++; render(true); });
+  pager.hidden = false;
+  render(false);
+})();
