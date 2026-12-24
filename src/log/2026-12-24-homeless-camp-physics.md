@@ -1,7 +1,6 @@
 ---
 title: "Homeless Camp Physics"
 date: 2026-12-24T01:00:00-06:00
-topics: ["Philosophy"]
 ---
 
 I frequently write at a place in east downtown Houston. It is a coffee shop, but one that feels like an open office concept. Long wooden tables, community seating, lots of Ikea light bulbs – you already know a place like it. The western wall is entirely glass, and it faces one of the largest homeless camps in the city.

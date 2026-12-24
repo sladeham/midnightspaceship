@@ -1,7 +1,6 @@
 ---
 title: "Call of the Void"
 date: 2026-12-24T10:00:00-06:00
-topics: ["Zeitgeist"]
 ---
 
 L’appel du vide.

@@ -22,6 +22,5 @@ The site rebuilds itself and the post is live in about a minute.
 
 - Every page has its own title, a search summary, share-card tags and structured data (BlogPosting / Blog / Person) so Google reads this as Slade Ham's blog.
 - A post's search summary is its opening lines, unless you fill in "Search summary" in the editor.
-- Topics (Zeitgeist, Philosophy, Musings) each get a page at /topics/…/. Pick them per post in the editor; edit the list in `src/_data/topicsList.json`.
 - `/sitemap.xml` and `/robots.txt` are generated automatically.
 - The share image is `src/assets/images/og-card.jpg`.

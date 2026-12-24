@@ -1,7 +1,6 @@
 ---
 title: "Omniscience"
 date: 2026-12-24T05:00:00-06:00
-topics: ["Zeitgeist"]
 ---
 
 If they give away super powers, you won’t find me in the Omniscience line. The internet is like having every possible thought all at one time, and this constant access to information and opinion ruins the experience a bit.

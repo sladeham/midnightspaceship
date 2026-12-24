@@ -30,9 +30,6 @@
 {%- if isPost %}
 <meta property="article:published_time" content="{{ page.date | isoDate }}">
 <meta property="article:author" content="{{ site.authorUrl }}">
-{%- for t in topics %}
-<meta property="article:tag" content="{{ t }}">
-{%- endfor %}
 {%- endif %}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ title or site.title }}">
@@ -51,8 +48,6 @@
   "image": site.url ~ site.ogImage,
   "inLanguage": "en-US",
   "wordCount": content | wordCount,
-  "articleSection": (topics or [])[0],
-  "keywords": topics or [],
   "author": person,
   "publisher": person,
   "isPartOf": { "@type": "Blog", "name": site.title, "url": site.url ~ "/" }
@@ -101,9 +96,6 @@
   <div class="hull__in">
     <span>© {{ build.year }} {{ site.author }}</span>
     <span class="hull__links">
-      {%- for t in topicsList %}
-      <a href="/topics/{{ t.slug }}/">{{ t.name }}</a>
-      {%- endfor %}
       <a href="/feed.xml">RSS</a>
       <a href="{{ site.mailingList }}">Mailing list</a>
       <a href="{{ site.mainSite }}">SladeHam.com</a>
