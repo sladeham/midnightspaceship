@@ -2,7 +2,7 @@
   <h2 id="log-h" class="log__h readout">{{ logHeading or "Ship's log" }}</h2>
   <ol class="log__list" reversed>
   {%- for post in logEntries %}
-    <li class="log__item log__item--{{ ['void','deep'][loop.index0 % 2] }}">
+    <li class="log__item log__item--{{ ['deep','void'][loop.index0 % 2] }}">
       <a href="{{ post.url }}">
         <span class="log__meta readout"><b>{{ post.date | stardate }}</b><time datetime="{{ post.date | isoDate }}">{{ post.date | shipDate }}</time></span>
         <div class="log__body">

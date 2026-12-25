@@ -126,8 +126,8 @@
       const on = i >= start && i < end;
       li.hidden = !on;
       if (on) {                                     // keep the bands alternating on every page
-        li.classList.toggle("log__item--void", shown % 2 === 0);
-        li.classList.toggle("log__item--deep", shown % 2 === 1);
+        li.classList.toggle("log__item--void", shown % 2 === 1);
+        li.classList.toggle("log__item--deep", shown % 2 === 0);
         shown++;
       }
     });
